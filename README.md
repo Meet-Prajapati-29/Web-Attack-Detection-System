@@ -43,7 +43,6 @@ The command-line workflow can:
 ├── cj.log                     # Input data (provide locally)
 ├── main.py                    # Command-line entry point
 ├── requirements.txt
-└── Practical_Log_Analysis_ipynbd.ipynb
 ```
 
 ## Requirements
@@ -59,7 +58,7 @@ Python packages are listed in [`requirements.txt`](requirements.txt).
 Open PowerShell, move to the project directory, and install the dependencies:
 
 ```powershell
-cd "C:\Users\meetp\Desktop\log & internship project\log"
+cd "C:\Users\"
 python --version
 python -m pip install -r requirements.txt
 ```
