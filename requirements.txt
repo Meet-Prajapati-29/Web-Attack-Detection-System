@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=2.0
+scipy>=1.12
+user-agents>=2.2
+scikit-learn>=1.4
+imbalanced-learn>=0.12
+seaborn>=0.13
+matplotlib>=3.8
